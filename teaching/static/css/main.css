@@ -1746,7 +1746,7 @@ button,
     flex-shrink: 1;
     margin: 0 0 6em 6em;
     position: relative;
-    width: calc(33.33333% - 6em); }
+    width: calc(50% - 6em); }
     .posts article:before {
       background: rgba(210, 215, 217, 0.75);
       content: '';
@@ -2377,3 +2377,81 @@ button,
 body {
   overflow-x: hidden;
 }
+
+.about-us-text {
+  font-size: 16px;
+}
+
+
+
+/* Accordion */
+
+/*
+  .accordion {
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(255, 140, 0, 0.3);
+  }
+
+  .accordion-item {
+    border-top: 1px solid #ffb347;
+  }
+
+  .accordion-item:first-child {
+    border-top: none;
+  }
+
+  .accordion-header {
+    background: #ff8000;
+    color: white;
+    padding: 15px 20px 15px 40px;
+    position: relative;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.3s ease;
+  }
+
+
+  .accordion-header:hover {
+    background: #ff9900;
+  }
+
+
+  .accordion-header::before {
+    content: "";
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 0;
+    height: 0;
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-top: 10px solid white;
+    transition: transform 0.3s ease;
+  }
+
+
+  .accordion-header.active::before {
+    transform: translateY(-50%) rotate(180deg);
+  }
+
+
+  .accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    background: #fff3e0;
+    color: #663300;
+    padding: 0 20px;
+    transition: max-height 0.4s ease, padding 0.4s ease;
+    font-size: 15px;
+    line-height: 1.4;
+  }
+
+  .accordion-content.open {
+    padding: 15px 20px;
+  }
+
+*/
+
+

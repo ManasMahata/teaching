@@ -276,4 +276,33 @@
     onScroll(); // trigger once in case it's already visible
   });
 
+
+	  // Accordion
+$('#myAccordion .accordion-header').on('click', function() {
+    const $header = $(this);
+    const $content = $header.next('.accordion-content');
+    const isOpen = $content.hasClass('open');
+
+    if (isOpen) {
+      // Smooth close
+      const currentHeight = $content[0].scrollHeight;
+      $content
+        .css('max-height', currentHeight + 'px')   // set current height to start transition
+        .removeClass('open');
+
+      // Trigger reflow to allow transition
+      $content[0].offsetHeight;
+
+      // Set max-height to 0 to collapse
+      $content.css('max-height', '0');
+      $header.removeClass('active');
+    } else {
+      // Open
+      $content.addClass('open');
+      $content.css('max-height', $content[0].scrollHeight + 'px');
+      $header.addClass('active');
+    }
+  });
+
+
 })(jQuery);
